@@ -1,0 +1,14 @@
+node_modules/
+dist/
+kimi_profile/
+qwen_profile/
+deepseek_profile/
+omni_profile/
+.env
+.env.local
+*.log
+.DS_Store
+coverage/
+.cache/
+.kilo
+
